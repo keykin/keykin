@@ -11,7 +11,7 @@
 
 ### 🛠 技能图谱
 <p>
-  <img src="https://skillicons.dev/icons?i=python,c++,js,nodejs,git" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,js,nodejs,git" />
 </p>
 
 ### 📈 活动热度
