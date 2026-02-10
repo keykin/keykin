@@ -11,7 +11,7 @@
 
 ### 🛠 技能图谱
 <p>
-  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,tailwind,nodejs,git,figma" />
+  <img src="https://skillicons.dev/icons?i=python,c++,js,nodejs,git" />
 </p>
 
 ### 📈 活动热度
@@ -22,10 +22,12 @@
   "Stay hungry, stay foolish."
 </p>
 
-## Hi there 👋
+
 
 <!--
 **keykin/keykin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+
+## Hi there 👋
 
 Here are some ideas to get you started:
 
